@@ -1,0 +1,129 @@
+Ultralytics 8.4.223 🚀 Python-3.12.3 torch-2.15.0+cu132 CPU (AMD EPYC 9D25 126-Core Processor)
+engine/trainer: agnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=16, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=coco128.yaml, degrees=0.0, deterministic=True, device=, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=3, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolov8n.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=train, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=100, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=None, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=/home/hatch/.yolo10-scratch/work/runs/detect/train, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=8, workspace=None
+WARNING ⚠️ Dataset 'coco128.yaml' images not found, missing path '/home/hatch/.yolo10-scratch/datasets/coco128/images/train2017'
+Dataset download success ✅ (2.4s), saved to /home/hatch/.yolo10-scratch/datasets
+                   from  n    params  module                                       arguments
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]
+  2                  -1  1      7360  ultralytics.nn.modules.block.C2f             [32, 32, 1, True]
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]
+  4                  -1  2     49664  ultralytics.nn.modules.block.C2f             [64, 64, 2, True]
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]
+  6                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]
+  8                  -1  1    460288  ultralytics.nn.modules.block.C2f             [256, 256, 1, True]
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 12                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 15                  -1  1     37248  ultralytics.nn.modules.block.C2f             [192, 64, 1]
+ 16                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 18                  -1  1    123648  ultralytics.nn.modules.block.C2f             [192, 128, 1]
+ 19                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 21                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]
+ 22        [15, 18, 21]  1    897664  ultralytics.nn.modules.head.Detect           [80, 16, None, [64, 128, 256]]
+Model summary: 129 layers, 3,157,200 parameters, 3,157,184 gradients, 8.9 GFLOPs
+Transferred 355/355 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+train: Fast image access ✅ (ping: 0.0±0.0 ms, read: 1471.8±1036.1 MB/s, size: 50.9 KB)
+train: New cache created: /home/hatch/.yolo10-scratch/datasets/coco128/labels/train2017.cache
+val: Fast image access ✅ (ping: 0.0±0.0 ms, read: 2035.1±1075.4 MB/s, size: 52.5 KB)
+optimizer: 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically...
+optimizer: AdamW(lr=0.000119, momentum=0.9) with parameter groups 57 weight(decay=0.0), 64 weight(decay=0.0005), 63 bias(decay=0.0)
+Plotting labels to /home/hatch/.yolo10-scratch/work/runs/detect/train/labels.jpg...
+Using 128 train, 128 val images for fraction=1.0 at imgsz=640
+Using 0 dataloader workers
+Logging results to /home/hatch/.yolo10-scratch/work/runs/detect/train
+Starting training for 3 epochs...
+Closing dataloader mosaic
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        128        929      0.632      0.568      0.627      0.468
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        128        929      0.675      0.566      0.672      0.497
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+                   all        128        929      0.676      0.608      0.689      0.511
+3 epochs completed in 0.078 hours.
+Optimizer stripped from /home/hatch/.yolo10-scratch/work/runs/detect/train/weights/last.pt, 6.5MB
+Optimizer stripped from /home/hatch/.yolo10-scratch/work/runs/detect/train/weights/best.pt, 6.5MB
+Validating /home/hatch/.yolo10-scratch/work/runs/detect/train/weights/best.pt...
+Ultralytics 8.4.223 🚀 Python-3.12.3 torch-2.15.0+cu132 CPU (AMD EPYC 9D25 126-Core Processor)
+Model summary (fused): 72 layers, 3,151,904 parameters, 0 gradients, 8.7 GFLOPs
+                   all        128        929      0.676       0.61      0.689      0.511
+                person         61        254      0.813      0.668      0.763      0.539
+               bicycle          3          6      0.815      0.333      0.393      0.323
+                   car         12         46      0.721      0.217      0.286      0.185
+            motorcycle          4          5      0.696      0.924      0.943      0.758
+              airplane          5          6      0.769      0.833      0.944      0.804
+                   bus          5          7      0.812      0.714      0.699       0.64
+                 train          3          3      0.558          1          1      0.855
+                 truck          5         12      0.828      0.403      0.482      0.323
+                  boat          2          6      0.534       0.39      0.573      0.406
+         traffic light          4         14      0.476      0.143      0.175      0.151
+             stop sign          2          2      0.966          1          1      0.658
+                 bench          5          9      0.348      0.121      0.543      0.391
+                  bird          2         16      0.802      0.761      0.917      0.636
+                   cat          4          4      0.692          1       0.95      0.807
+                   dog          9          9      0.857      0.889      0.884      0.629
+                 horse          1          2      0.697          1          1       0.65
+              elephant          4         17      0.768      0.882      0.919      0.657
+                  bear          1          1      0.448          1          1          1
+                 zebra          2          4      0.849          1          1      0.975
+               giraffe          4          9      0.927          1          1      0.767
+              backpack          4          6      0.633      0.333      0.439      0.278
+              umbrella          4         18      0.687      0.667      0.766      0.495
+               handbag          9         19        0.9      0.105      0.291      0.153
+                   tie          6          7      0.489      0.571      0.536      0.384
+              suitcase          2          4      0.708          1       0.95      0.622
+               frisbee          5          5      0.565        0.8      0.802      0.693
+                  skis          1          1       0.81          1          1        0.5
+             snowboard          2          7      0.647      0.714      0.795      0.517
+           sports ball          6          6       0.71      0.421        0.5        0.3
+                  kite          2         10      0.659        0.4      0.548      0.204
+          baseball bat          4          4      0.388       0.25      0.332      0.234
+        baseball glove          4          7      0.777      0.429      0.426        0.3
+            skateboard          3          5      0.779        0.6      0.604      0.465
+         tennis racket          5          7      0.535      0.335      0.479       0.29
+                bottle          6         18      0.584      0.469      0.482      0.279
+            wine glass          5         16      0.767      0.625      0.639      0.345
+                   cup         10         36      0.535      0.389      0.424      0.301
+                  fork          6          6      0.558      0.167      0.202      0.173
+                 knife          7         16      0.614      0.438      0.569      0.348
+                 spoon          5         22       0.78      0.318      0.371      0.222
+                  bowl          9         28       0.62       0.75      0.722      0.552
+                banana          1          1      0.312          1          1      0.112
+              sandwich          2          2       0.95          1          1          1
+                orange          1          4      0.707       0.62      0.901      0.592
+              broccoli          4         11      0.465      0.182      0.281      0.221
+                carrot          3         24      0.552      0.772      0.741      0.474
+               hot dog          1          2      0.442          1      0.835      0.802
+                 pizza          5          5      0.735          1          1      0.847
+                 donut          2         14      0.609          1      0.909      0.825
+                  cake          4          4      0.809          1          1      0.909
+                 chair          9         35      0.455      0.548      0.472      0.296
+                 couch          5          6      0.549      0.667      0.768      0.589
+          potted plant          9         14      0.852      0.643      0.734      0.497
+                   bed          3          3          1      0.913          1       0.74
+          dining table         10         13      0.432      0.615      0.561      0.434
+                toilet          2          2      0.601        0.5      0.835      0.802
+                    tv          2          2      0.844          1          1       0.95
+                laptop          2          3          1          0      0.736      0.648
+                 mouse          2          2          1          0     0.0281    0.00281
+                remote          5          8      0.803        0.5      0.628      0.538
+            cell phone          5          8      0.184     0.0688     0.0799     0.0507
+             microwave          3          3      0.523      0.667      0.865      0.772
+                  oven          5          5      0.524        0.4      0.443      0.335
+                  sink          4          6      0.611      0.333      0.361      0.247
+          refrigerator          5          5      0.547        0.4      0.713      0.581
+                  book          6         29      0.474      0.207      0.393      0.206
+                 clock          8          9       0.86      0.889      0.899       0.76
+                  vase          2          2      0.476          1      0.835      0.802
+              scissors          1          1          1          0          1        0.4
+            teddy bear          6         21      0.783      0.516      0.674      0.427
+            toothbrush          2          5      0.797        0.8      0.847        0.6
+Speed: 0.8ms preprocess, 87.1ms inference, 0.0ms loss, 3.5ms postprocess per image
+Results saved to /home/hatch/.yolo10-scratch/work/runs/detect/train
+TRAINING DONE in 319.6 seconds
