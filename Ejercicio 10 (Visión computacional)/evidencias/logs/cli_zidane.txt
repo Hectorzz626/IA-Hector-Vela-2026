@@ -1,0 +1,6 @@
+Ultralytics 8.4.223 🚀 Python-3.12.3 torch-2.15.0+cu132 CPU (AMD EPYC 9D25 126-Core Processor)
+YOLOv8n summary (fused): 72 layers, 3,151,904 parameters, 0 gradients, 8.7 GFLOPs
+image 1/1 /home/hatch/.yolo10-scratch/work/zidane.jpg: 384x640 2 persons, 1 tie, 445.5ms
+Speed: 22.7ms preprocess, 445.5ms inference, 43.0ms postprocess per image at shape (1, 3, 384, 640)
+Results saved to /home/hatch/.yolo10-scratch/work/runs/detect/predict
+💡 Learn more at https://docs.ultralytics.com/modes/predict
