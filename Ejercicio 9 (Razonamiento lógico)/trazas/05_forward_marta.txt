@@ -1,0 +1,40 @@
+========================================================================
+EJERCICIO 9 — RAZONAMIENTO LÓGICO: ENCADENAMIENTO EN LA BIBLIOTECA
+========================================================================
+Base: kb/biblioteca.yaml
+Hechos:
+  Estudiante(Ana)
+  Estudiante(Luis)
+  Profesor(Marta)
+  TieneCredencial(Ana)
+  TieneCredencial(Marta)
+  HorarioNocturno(Hoy)
+Reglas (en orden):
+  R_miembro_est:  Estudiante(x) ∧ TieneCredencial(x)  →  Miembro(x)
+  R_miembro_prof:  Profesor(x)  →  Miembro(x)
+  R_acceso:  Miembro(x) ∧ HorarioNocturno(Hoy)  →  AccesoNoche(x)
+  R_beca:  Estudiante(x) ∧ TieneCredencial(x)  →  Becario(x)
+
+========================================================================
+CONSULTA: AccesoNoche(Marta)
+========================================================================
+--- Encadenamiento hacia adelante ---
+Hechos iniciales (6): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy)
+Consulta: AccesoNoche(Marta)
+--- Ronda 1 (hechos al empezar: 6) ---
+  Dispara R_miembro_est {x/Ana}  =>  Miembro(Ana)
+  Dispara R_miembro_prof {x/Marta}  =>  Miembro(Marta)
+  Dispara R_beca {x/Ana}  =>  Becario(Ana)
+  Nuevos en esta ronda: Miembro(Ana), Miembro(Marta), Becario(Ana)
+--- Ronda 2 (hechos al empezar: 9) ---
+  Dispara R_acceso {x/Ana}  =>  AccesoNoche(Ana)
+  Dispara R_acceso {x/Marta}  =>  AccesoNoche(Marta)
+  Nuevos en esta ronda: AccesoNoche(Ana), AccesoNoche(Marta)
+--- Ronda 3 (hechos al empezar: 11) ---
+  Sin átomos nuevos: punto fijo alcanzado.
+Consulta PROBADA: AccesoNoche(Marta)
+Átomos nuevos inferidos (5), en orden: Miembro(Ana), Miembro(Marta), Becario(Ana), AccesoNoche(Ana), AccesoNoche(Marta)
+Resultado hacia adelante: PROBADA
+
+========================================================================
+Fin de la corrida.
