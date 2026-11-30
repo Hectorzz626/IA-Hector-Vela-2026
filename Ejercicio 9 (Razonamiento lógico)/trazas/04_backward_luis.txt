@@ -1,0 +1,44 @@
+========================================================================
+EJERCICIO 9 — RAZONAMIENTO LÓGICO: ENCADENAMIENTO EN LA BIBLIOTECA
+========================================================================
+Base: kb/biblioteca.yaml
+Hechos:
+  Estudiante(Ana)
+  Estudiante(Luis)
+  Profesor(Marta)
+  TieneCredencial(Ana)
+  TieneCredencial(Marta)
+  HorarioNocturno(Hoy)
+Reglas (en orden):
+  R_miembro_est:  Estudiante(x) ∧ TieneCredencial(x)  →  Miembro(x)
+  R_miembro_prof:  Profesor(x)  →  Miembro(x)
+  R_acceso:  Miembro(x) ∧ HorarioNocturno(Hoy)  →  AccesoNoche(x)
+  R_beca:  Estudiante(x) ∧ TieneCredencial(x)  →  Becario(x)
+
+========================================================================
+CONSULTA: AccesoNoche(Luis)
+========================================================================
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Luis)
+meta   AccesoNoche(Luis)
+regla  R_acceso  {x/Luis}
+  meta   Miembro(Luis)
+  regla  R_miembro_est  {x/Luis}
+    meta   Estudiante(Luis)
+    hecho  Estudiante(Luis)  {x/Luis}
+    meta   TieneCredencial(Luis)
+    fallo  TieneCredencial(Luis)
+  <- R_miembro_est no prueba Miembro(Luis); se prueba la siguiente regla
+  regla  R_miembro_prof  {x/Luis}
+    meta   Profesor(Luis)
+    fallo  Profesor(Luis)
+  <- R_miembro_prof no prueba Miembro(Luis); se prueba la siguiente regla
+  fallo  Miembro(Luis)
+<- R_acceso no prueba AccesoNoche(Luis); se prueba la siguiente regla
+fallo  AccesoNoche(Luis)
+Consulta NO probada.
+Metas visitadas (5): AccesoNoche(Luis), Miembro(Luis), Estudiante(Luis), TieneCredencial(Luis), Profesor(Luis)
+Resultado hacia atrás: NO PROBADA
+
+========================================================================
+Fin de la corrida.
