@@ -1,0 +1,38 @@
+========================================================================
+EJERCICIO 9 — RAZONAMIENTO LÓGICO: ENCADENAMIENTO EN LA BIBLIOTECA
+========================================================================
+Base: kb/biblioteca.yaml
+Hechos:
+  Estudiante(Ana)
+  Estudiante(Luis)
+  Profesor(Marta)
+  TieneCredencial(Ana)
+  TieneCredencial(Marta)
+  HorarioNocturno(Hoy)
+Reglas (en orden):
+  R_miembro_est:  Estudiante(x) ∧ TieneCredencial(x)  →  Miembro(x)
+  R_miembro_prof:  Profesor(x)  →  Miembro(x)
+  R_acceso:  Miembro(x) ∧ HorarioNocturno(Hoy)  →  AccesoNoche(x)
+  R_beca:  Estudiante(x) ∧ TieneCredencial(x)  →  Becario(x)
+
+========================================================================
+CONSULTA: AccesoNoche(Ana)
+========================================================================
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Ana)
+meta   AccesoNoche(Ana)
+regla  R_acceso  {x/Ana}
+  meta   Miembro(Ana)
+  regla  R_miembro_est  {x/Ana}
+    meta   Estudiante(Ana)
+    hecho  Estudiante(Ana)  {x/Ana}
+    meta   TieneCredencial(Ana)
+    hecho  TieneCredencial(Ana)  {x/Ana}
+  meta   HorarioNocturno(Hoy)
+  hecho  HorarioNocturno(Hoy)  {x/Ana}
+Consulta PROBADA.
+Metas visitadas (5): AccesoNoche(Ana), Miembro(Ana), Estudiante(Ana), TieneCredencial(Ana), HorarioNocturno(Hoy)
+Resultado hacia atrás: PROBADA
+
+========================================================================
+Fin de la corrida.
