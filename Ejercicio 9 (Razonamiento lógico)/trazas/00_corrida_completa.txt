@@ -1,0 +1,180 @@
+========================================================================
+EJERCICIO 9 — RAZONAMIENTO LÓGICO: ENCADENAMIENTO EN LA BIBLIOTECA
+========================================================================
+Base: kb/biblioteca.yaml
+Hechos:
+  Estudiante(Ana)
+  Estudiante(Luis)
+  Profesor(Marta)
+  TieneCredencial(Ana)
+  TieneCredencial(Marta)
+  HorarioNocturno(Hoy)
+Reglas (en orden):
+  R_miembro_est:  Estudiante(x) ∧ TieneCredencial(x)  →  Miembro(x)
+  R_miembro_prof:  Profesor(x)  →  Miembro(x)
+  R_acceso:  Miembro(x) ∧ HorarioNocturno(Hoy)  →  AccesoNoche(x)
+  R_beca:  Estudiante(x) ∧ TieneCredencial(x)  →  Becario(x)
+
+========================================================================
+CONSULTA: AccesoNoche(Ana)
+========================================================================
+--- Encadenamiento hacia adelante ---
+Hechos iniciales (6): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy)
+Consulta: AccesoNoche(Ana)
+--- Ronda 1 (hechos al empezar: 6) ---
+  Dispara R_miembro_est {x/Ana}  =>  Miembro(Ana)
+  Dispara R_miembro_prof {x/Marta}  =>  Miembro(Marta)
+  Dispara R_beca {x/Ana}  =>  Becario(Ana)
+  Nuevos en esta ronda: Miembro(Ana), Miembro(Marta), Becario(Ana)
+--- Ronda 2 (hechos al empezar: 9) ---
+  Dispara R_acceso {x/Ana}  =>  AccesoNoche(Ana)
+  Dispara R_acceso {x/Marta}  =>  AccesoNoche(Marta)
+  Nuevos en esta ronda: AccesoNoche(Ana), AccesoNoche(Marta)
+--- Ronda 3 (hechos al empezar: 11) ---
+  Sin átomos nuevos: punto fijo alcanzado.
+Consulta PROBADA: AccesoNoche(Ana)
+Átomos nuevos inferidos (5), en orden: Miembro(Ana), Miembro(Marta), Becario(Ana), AccesoNoche(Ana), AccesoNoche(Marta)
+Resultado hacia adelante: PROBADA
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Ana)
+meta   AccesoNoche(Ana)
+regla  R_acceso  {x/Ana}
+  meta   Miembro(Ana)
+  regla  R_miembro_est  {x/Ana}
+    meta   Estudiante(Ana)
+    hecho  Estudiante(Ana)  {x/Ana}
+    meta   TieneCredencial(Ana)
+    hecho  TieneCredencial(Ana)  {x/Ana}
+  meta   HorarioNocturno(Hoy)
+  hecho  HorarioNocturno(Hoy)  {x/Ana}
+Consulta PROBADA.
+Metas visitadas (5): AccesoNoche(Ana), Miembro(Ana), Estudiante(Ana), TieneCredencial(Ana), HorarioNocturno(Hoy)
+Resultado hacia atrás: PROBADA
+
+========================================================================
+CONSULTA: AccesoNoche(Luis)
+========================================================================
+--- Encadenamiento hacia adelante ---
+Hechos iniciales (6): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy)
+Consulta: AccesoNoche(Luis)
+--- Ronda 1 (hechos al empezar: 6) ---
+  Dispara R_miembro_est {x/Ana}  =>  Miembro(Ana)
+  Dispara R_miembro_prof {x/Marta}  =>  Miembro(Marta)
+  Dispara R_beca {x/Ana}  =>  Becario(Ana)
+  Nuevos en esta ronda: Miembro(Ana), Miembro(Marta), Becario(Ana)
+--- Ronda 2 (hechos al empezar: 9) ---
+  Dispara R_acceso {x/Ana}  =>  AccesoNoche(Ana)
+  Dispara R_acceso {x/Marta}  =>  AccesoNoche(Marta)
+  Nuevos en esta ronda: AccesoNoche(Ana), AccesoNoche(Marta)
+--- Ronda 3 (hechos al empezar: 11) ---
+  Sin átomos nuevos: punto fijo alcanzado.
+Consulta NO probada: AccesoNoche(Luis)
+Átomos nuevos inferidos (5), en orden: Miembro(Ana), Miembro(Marta), Becario(Ana), AccesoNoche(Ana), AccesoNoche(Marta)
+Resultado hacia adelante: NO PROBADA
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Luis)
+meta   AccesoNoche(Luis)
+regla  R_acceso  {x/Luis}
+  meta   Miembro(Luis)
+  regla  R_miembro_est  {x/Luis}
+    meta   Estudiante(Luis)
+    hecho  Estudiante(Luis)  {x/Luis}
+    meta   TieneCredencial(Luis)
+    fallo  TieneCredencial(Luis)
+  <- R_miembro_est no prueba Miembro(Luis); se prueba la siguiente regla
+  regla  R_miembro_prof  {x/Luis}
+    meta   Profesor(Luis)
+    fallo  Profesor(Luis)
+  <- R_miembro_prof no prueba Miembro(Luis); se prueba la siguiente regla
+  fallo  Miembro(Luis)
+<- R_acceso no prueba AccesoNoche(Luis); se prueba la siguiente regla
+fallo  AccesoNoche(Luis)
+Consulta NO probada.
+Metas visitadas (5): AccesoNoche(Luis), Miembro(Luis), Estudiante(Luis), TieneCredencial(Luis), Profesor(Luis)
+Resultado hacia atrás: NO PROBADA
+
+========================================================================
+CONSULTA: AccesoNoche(Marta)
+========================================================================
+--- Encadenamiento hacia adelante ---
+Hechos iniciales (6): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy)
+Consulta: AccesoNoche(Marta)
+--- Ronda 1 (hechos al empezar: 6) ---
+  Dispara R_miembro_est {x/Ana}  =>  Miembro(Ana)
+  Dispara R_miembro_prof {x/Marta}  =>  Miembro(Marta)
+  Dispara R_beca {x/Ana}  =>  Becario(Ana)
+  Nuevos en esta ronda: Miembro(Ana), Miembro(Marta), Becario(Ana)
+--- Ronda 2 (hechos al empezar: 9) ---
+  Dispara R_acceso {x/Ana}  =>  AccesoNoche(Ana)
+  Dispara R_acceso {x/Marta}  =>  AccesoNoche(Marta)
+  Nuevos en esta ronda: AccesoNoche(Ana), AccesoNoche(Marta)
+--- Ronda 3 (hechos al empezar: 11) ---
+  Sin átomos nuevos: punto fijo alcanzado.
+Consulta PROBADA: AccesoNoche(Marta)
+Átomos nuevos inferidos (5), en orden: Miembro(Ana), Miembro(Marta), Becario(Ana), AccesoNoche(Ana), AccesoNoche(Marta)
+Resultado hacia adelante: PROBADA
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Marta)
+meta   AccesoNoche(Marta)
+regla  R_acceso  {x/Marta}
+  meta   Miembro(Marta)
+  regla  R_miembro_est  {x/Marta}
+    meta   Estudiante(Marta)
+    fallo  Estudiante(Marta)
+  <- R_miembro_est no prueba Miembro(Marta); se prueba la siguiente regla
+  regla  R_miembro_prof  {x/Marta}
+    meta   Profesor(Marta)
+    hecho  Profesor(Marta)  {x/Marta}
+  meta   HorarioNocturno(Hoy)
+  hecho  HorarioNocturno(Hoy)  {x/Marta}
+Consulta PROBADA.
+Metas visitadas (5): AccesoNoche(Marta), Miembro(Marta), Estudiante(Marta), Profesor(Marta), HorarioNocturno(Hoy)
+Resultado hacia atrás: PROBADA
+
+========================================================================
+VARIANTE DEL REPORTE: se añade TieneCredencial(Luis)
+========================================================================
+Pregunta: ¿AccesoNoche(Luis) queda probada si Luis sí tiene credencial?
+Hechos ahora (7): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis)
+
+========================================================================
+CONSULTA: AccesoNoche(Luis)
+========================================================================
+--- Encadenamiento hacia adelante ---
+Hechos iniciales (7): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis)
+Consulta: AccesoNoche(Luis)
+--- Ronda 1 (hechos al empezar: 7) ---
+  Dispara R_miembro_est {x/Ana}  =>  Miembro(Ana)
+  Dispara R_miembro_est {x/Luis}  =>  Miembro(Luis)
+  Dispara R_miembro_prof {x/Marta}  =>  Miembro(Marta)
+  Dispara R_beca {x/Ana}  =>  Becario(Ana)
+  Dispara R_beca {x/Luis}  =>  Becario(Luis)
+  Nuevos en esta ronda: Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis)
+--- Ronda 2 (hechos al empezar: 12) ---
+  Dispara R_acceso {x/Ana}  =>  AccesoNoche(Ana)
+  Dispara R_acceso {x/Luis}  =>  AccesoNoche(Luis)
+  Dispara R_acceso {x/Marta}  =>  AccesoNoche(Marta)
+  Nuevos en esta ronda: AccesoNoche(Ana), AccesoNoche(Luis), AccesoNoche(Marta)
+--- Ronda 3 (hechos al empezar: 15) ---
+  Sin átomos nuevos: punto fijo alcanzado.
+Consulta PROBADA: AccesoNoche(Luis)
+Átomos nuevos inferidos (8), en orden: Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis), AccesoNoche(Ana), AccesoNoche(Luis), AccesoNoche(Marta)
+Resultado hacia adelante: PROBADA
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Luis)
+meta   AccesoNoche(Luis)
+regla  R_acceso  {x/Luis}
+  meta   Miembro(Luis)
+  regla  R_miembro_est  {x/Luis}
+    meta   Estudiante(Luis)
+    hecho  Estudiante(Luis)  {x/Luis}
+    meta   TieneCredencial(Luis)
+    hecho  TieneCredencial(Luis)  {x/Luis}
+  meta   HorarioNocturno(Hoy)
+  hecho  HorarioNocturno(Hoy)  {x/Luis}
+Consulta PROBADA.
+Metas visitadas (5): AccesoNoche(Luis), Miembro(Luis), Estudiante(Luis), TieneCredencial(Luis), HorarioNocturno(Hoy)
+Resultado hacia atrás: PROBADA
+
+========================================================================
+Fin de la corrida.
