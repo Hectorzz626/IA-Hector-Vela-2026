@@ -1,0 +1,60 @@
+========================================================================
+EJERCICIO 9 — RAZONAMIENTO LÓGICO: ENCADENAMIENTO EN LA BIBLIOTECA
+========================================================================
+Base: kb/biblioteca.yaml
+Hechos:
+  Estudiante(Ana)
+  Estudiante(Luis)
+  Profesor(Marta)
+  TieneCredencial(Ana)
+  TieneCredencial(Marta)
+  HorarioNocturno(Hoy)
+Reglas (en orden):
+  R_miembro_est:  Estudiante(x) ∧ TieneCredencial(x)  →  Miembro(x)
+  R_miembro_prof:  Profesor(x)  →  Miembro(x)
+  R_acceso:  Miembro(x) ∧ HorarioNocturno(Hoy)  →  AccesoNoche(x)
+  R_beca:  Estudiante(x) ∧ TieneCredencial(x)  →  Becario(x)
+VARIANTE: se añade el hecho TieneCredencial(Luis)
+  Hechos ahora (7): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis)
+
+========================================================================
+CONSULTA: AccesoNoche(Luis)
+========================================================================
+--- Encadenamiento hacia adelante ---
+Hechos iniciales (7): Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis)
+Consulta: AccesoNoche(Luis)
+--- Ronda 1 (hechos al empezar: 7) ---
+  Dispara R_miembro_est {x/Ana}  =>  Miembro(Ana)
+  Dispara R_miembro_est {x/Luis}  =>  Miembro(Luis)
+  Dispara R_miembro_prof {x/Marta}  =>  Miembro(Marta)
+  Dispara R_beca {x/Ana}  =>  Becario(Ana)
+  Dispara R_beca {x/Luis}  =>  Becario(Luis)
+  Nuevos en esta ronda: Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis)
+--- Ronda 2 (hechos al empezar: 12) ---
+  Dispara R_acceso {x/Ana}  =>  AccesoNoche(Ana)
+  Dispara R_acceso {x/Luis}  =>  AccesoNoche(Luis)
+  Dispara R_acceso {x/Marta}  =>  AccesoNoche(Marta)
+  Nuevos en esta ronda: AccesoNoche(Ana), AccesoNoche(Luis), AccesoNoche(Marta)
+--- Ronda 3 (hechos al empezar: 15) ---
+  Sin átomos nuevos: punto fijo alcanzado.
+Consulta PROBADA: AccesoNoche(Luis)
+Átomos nuevos inferidos (8), en orden: Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis), AccesoNoche(Ana), AccesoNoche(Luis), AccesoNoche(Marta)
+Resultado hacia adelante: PROBADA
+--- Encadenamiento hacia atrás ---
+Consulta: AccesoNoche(Luis)
+meta   AccesoNoche(Luis)
+regla  R_acceso  {x/Luis}
+  meta   Miembro(Luis)
+  regla  R_miembro_est  {x/Luis}
+    meta   Estudiante(Luis)
+    hecho  Estudiante(Luis)  {x/Luis}
+    meta   TieneCredencial(Luis)
+    hecho  TieneCredencial(Luis)  {x/Luis}
+  meta   HorarioNocturno(Hoy)
+  hecho  HorarioNocturno(Hoy)  {x/Luis}
+Consulta PROBADA.
+Metas visitadas (5): AccesoNoche(Luis), Miembro(Luis), Estudiante(Luis), TieneCredencial(Luis), HorarioNocturno(Hoy)
+Resultado hacia atrás: PROBADA
+
+========================================================================
+Fin de la corrida.
