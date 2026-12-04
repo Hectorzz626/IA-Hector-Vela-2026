@@ -1,57 +1,65 @@
-# Mexico as a 1,000-city graph
+# México como un grafo de 1,000 ciudades
 
-A geographic graph of Mexico: **1,000 cities** pinned to real latitude/longitude, linked by proximity rather than a force-directed layout.
+Un grafo geográfico de México: **1,000 ciudades** fijadas a su latitud/longitud real, unidas por proximidad y no por un acomodo de fuerzas (force-directed).
 
-Open [`mexico_map.html`](mexico_map.html) in a browser to explore it. Search a city, filter by state, hover a node for its neighborhood, and pan/zoom the map. Circle size is log population.
+Abre [`mexico_map.html`](mexico_map.html) en un navegador para explorarlo. Busca una ciudad, filtra por estado, pasa el cursor sobre un nodo para ver su vecindario, y mueve la vista o haz zoom en el mapa. El tamaño del círculo es el logaritmo de la población.
 
 | | |
 | --- | --- |
-| Nodes | 1,000 |
-| Edges | 2,565 |
-| Mean edge | 31.55 km |
-| MST bridges | 10 |
+| Nodos | 1,000 |
+| Aristas | 2,565 |
+| Arista promedio | 31.55 km |
+| Puentes MST | 10 |
 
-## How the graph is built
+## Cómo se construye el grafo
 
-1. Load Mexican populated places from [GeoNames `cities1000`](https://download.geonames.org/export/dump/) (`data/cities1000.txt`).
-2. Keep the most populous 1,000 places with at least **3 km** of separation, so stacked suburbs do not collapse into one pixel.
-3. Connect each city to its **4 nearest neighbors** by haversine distance. That local mesh already looks like a road sketch.
-4. Union a **minimum spanning tree** so remote ends (Baja California, Yucatán, the northern border) stay in one connected component. Ten of those MST edges are bridges that were not already in the 4-NN mesh.
+1. Se cargan los lugares poblados de México desde [GeoNames `cities1000`](https://download.geonames.org/export/dump/) (`data/cities1000.txt`).
+2. Se quedan los 1,000 lugares más poblados con al menos **3 km** de separación, para que los suburbios pegados no colapsen en un solo píxel.
+3. Cada ciudad se conecta con sus **4 vecinos más cercanos** por distancia haversine. Esa malla local ya se parece a un bosquejo de carreteras.
+4. Se une un **árbol de expansión mínima** (MST) para que los extremos remotos (Baja California, Yucatán, la frontera norte) queden en un solo componente conexo. Diez de esas aristas del MST son puentes que no estaban ya en la malla de 4 vecinos.
 
-Layout is longitude × latitude, not a scramble.
+El acomodo es longitud × latitud, no un revoltijo.
 
-## Regenerating
+## Regenerar
 
-Python 3, no extra packages for the graph and HTML:
+Python 3, sin paquetes extra para el grafo y el HTML:
 
 ```bash
 python3 generate_mexico_graph.py
 ```
 
-That writes:
+Eso escribe:
 
-- `mexico_cities_graph.json` — nodes, edges, coast outline, and metadata
-- `mexico_map.html` — self-contained interactive map (graph JSON inlined)
+- `mexico_cities_graph.json` — nodos, aristas, contorno de la costa y metadatos
+- `mexico_map.html` — mapa interactivo autocontenido (el JSON del grafo va incrustado)
 
-Optional static PNG (needs matplotlib):
+PNG estático opcional (necesita matplotlib):
 
 ```bash
 python3 emit_viz.py
 ```
 
-Writes `mexico_graph_preview.png` from the current graph JSON.
+Escribe `mexico_graph_preview.png` a partir del JSON actual del grafo.
 
-## Files
+## Archivos
 
 ```
-generate_mexico_graph.py   build graph, HTML, and adjacency matrix
-emit_viz.py                PNG preview from mexico_cities_graph.json
-mexico_map.html            interactive map
-mexico_cities_graph.json   graph payload
-data/cities1000.txt        GeoNames dump (CC-BY 3.0)
-data/mexico.geojson        country outline
+generate_mexico_graph.py   construye el grafo, el HTML y la matriz de adyacencia
+emit_viz.py                vista previa PNG a partir de mexico_cities_graph.json
+mexico_map.html            mapa interactivo (con A* entre ciudades)
+mexico_cities_graph.json   datos del grafo
+mexico_adjacency_matrix.json  matriz de adyacencia del grafo
+astar_mexico.py            A* en terminal entre dos ciudades (--from-city / --to)
+mexico-city-graph.canvas.tsx  componente del mapa para Cursor/canvas
+evidencia_astar.txt        salidas de terminal de las corridas de verificación
+data/cities1000.txt        volcado de GeoNames (CC-BY 3.0)
+data/mexico.geojson        contorno del país
 ```
 
-## Data
+## Ruta con A*
 
-City coordinates and populations come from [GeoNames](https://www.geonames.org/) `cities1000`, licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Admin-1 codes in that dump are the historic GeoNames numbering, mapped to state names in `generate_mexico_graph.py`.
+Este mapa calcula la ruta óptima con **A\*** entre dos ciudades cualesquiera y dibuja el camino (origen en verde, destino en rojo). Los detalles, la heurística y la verificación están en [`README_ASTAR.md`](README_ASTAR.md).
+
+## Datos
+
+Las coordenadas y poblaciones de las ciudades vienen de [GeoNames](https://www.geonames.org/) `cities1000`, con licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Los códigos admin-1 de ese volcado son la numeración histórica de GeoNames, mapeados a nombres de estados en `generate_mexico_graph.py`.
