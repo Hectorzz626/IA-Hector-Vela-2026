@@ -1,0 +1,200 @@
+=== Mérida -> Mexico City ===
+A*  Mérida (Yucatán)  →  Mexico City (Mexico City)
+Costo total: 1430.8 km · 54 tramos · 55 ciudades
+Nodos expandidos: 226 · generados: 331
+
+   1. Mérida (Yucatán) → Tekoh (Yucatán): 29.7 km
+   2. Tekoh (Yucatán) → Tekit (Yucatán): 27.5 km
+   3. Tekit (Yucatán) → Ticul (Yucatán): 26.0 km
+   4. Ticul (Yucatán) → Muna (Yucatán): 21.1 km
+   5. Muna (Yucatán) → Calkiní (Campeche): 37.5 km
+   6. Calkiní (Campeche) → Pomuch (Campeche): 28.8 km
+   7. Pomuch (Campeche) → Champotón (Campeche): 104.8 km
+   8. Champotón (Campeche) → Escárcega (Campeche): 82.2 km
+   9. Escárcega (Campeche) → Ciudad del Carmen (Campeche): 114.3 km
+  10. Ciudad del Carmen (Campeche) → Frontera (Tabasco): 86.7 km
+  11. Frontera (Tabasco) → Jalpa de Méndez (Tabasco): 60.1 km
+  12. Jalpa de Méndez (Tabasco) → Cunduacán (Tabasco): 16.9 km
+  13. Cunduacán (Tabasco) → Cárdenas (Tabasco): 22.6 km
+  14. Cárdenas (Tabasco) → Villa la Venta (Tabasco): 71.7 km
+  15. Villa la Venta (Tabasco) → Ixhuatlán del Sureste (Veracruz): 37.2 km
+  16. Ixhuatlán del Sureste (Veracruz) → Minatitlán (Veracruz): 17.9 km
+  17. Minatitlán (Veracruz) → Oteapan (Veracruz): 11.6 km
+  18. Oteapan (Veracruz) → Acayucan (Veracruz): 26.8 km
+  19. Acayucan (Veracruz) → Juan Rodríguez Clara (Veracruz): 51.8 km
+  20. Juan Rodríguez Clara (Veracruz) → Isla (Veracruz): 14.1 km
+  21. Isla (Veracruz) → Loma Bonita (Oaxaca): 38.0 km
+  22. Loma Bonita (Oaxaca) → Tres Valles (Veracruz): 30.8 km
+  23. Tres Valles (Veracruz) → La Isla (Veracruz): 40.1 km
+  24. La Isla (Veracruz) → Piedras Negras (Veracruz): 19.1 km
+  25. Piedras Negras (Veracruz) → Soledad de Doblado (Veracruz): 40.4 km
+  26. Soledad de Doblado (Veracruz) → Paso del Macho (Veracruz): 32.9 km
+  27. Paso del Macho (Veracruz) → Córdoba (Veracruz): 23.3 km
+  28. Córdoba (Veracruz) → Ixtaczoquitlán (Veracruz): 14.8 km
+  29. Ixtaczoquitlán (Veracruz) → Orizaba (Veracruz): 3.9 km
+  30. Orizaba (Veracruz) → Maltrata (Veracruz): 19.1 km
+  31. Maltrata (Veracruz) → Cuacnopalan (Puebla): 24.8 km
+  32. Cuacnopalan (Puebla) → Palmarito Tochapan (Puebla): 16.3 km
+  33. Palmarito Tochapan (Puebla) → Tlaixpan (Puebla): 10.6 km
+  34. Tlaixpan (Puebla) → Huixcolotla (Puebla): 3.6 km
+  35. Huixcolotla (Puebla) → Tepeaca (Puebla): 14.4 km
+  36. Tepeaca (Puebla) → Tepatlaxco de Hidalgo (Puebla): 14.8 km
+  37. Tepatlaxco de Hidalgo (Puebla) → Santa María Xonacatepec (Puebla): 13.7 km
+  38. Santa María Xonacatepec (Puebla) → Villa Vicente Guerrero (Tlaxcala): 7.4 km
+  39. Villa Vicente Guerrero (Tlaxcala) → Papalotla (Tlaxcala): 6.6 km
+  40. Papalotla (Tlaxcala) → Xicohtzinco (Tlaxcala): 3.2 km
+  41. Xicohtzinco (Tlaxcala) → San Miguel Xoxtla (Puebla): 7.8 km
+  42. San Miguel Xoxtla (Puebla) → Santa Ana Xalmimilulco (Puebla): 9.3 km
+  43. Santa Ana Xalmimilulco (Puebla) → San Rafael Tlanalapan (Puebla): 12.6 km
+  44. San Rafael Tlanalapan (Puebla) → Ciudad de Nanacamilpa (Tlaxcala): 23.6 km
+  45. Ciudad de Nanacamilpa (Tlaxcala) → Emiliano Zapata (Hidalgo): 18.0 km
+  46. Emiliano Zapata (Hidalgo) → Ciudad Sahagun (Hidalgo): 13.8 km
+  47. Ciudad Sahagun (Hidalgo) → Otumba (México): 20.8 km
+  48. Otumba (México) → Teotihuacán de Arista (México): 11.0 km
+  49. Teotihuacán de Arista (México) → San Martín Azcatepec (México): 11.7 km
+  50. San Martín Azcatepec (México) → Ojo de Agua (México): 4.0 km
+  51. Ojo de Agua (México) → Ecatepec de Morelos (México): 9.9 km
+  52. Ecatepec de Morelos (México) → Puerto Escondido (Tepeolulco Puerto Escondido) (México): 7.1 km
+  53. Puerto Escondido (Tepeolulco Puerto Escondido) (México) → Gustavo Adolfo Madero (Mexico City): 6.6 km
+  54. Gustavo Adolfo Madero (Mexico City) → Mexico City (Mexico City): 7.5 km
+
+Camino: Mérida → Tekoh → Tekit → Ticul → Muna → Calkiní → Pomuch → Champotón → Escárcega → Ciudad del Carmen → Frontera → Jalpa de Méndez → Cunduacán → Cárdenas → Villa la Venta → Ixhuatlán del Sureste → Minatitlán → Oteapan → Acayucan → Juan Rodríguez Clara → Isla → Loma Bonita → Tres Valles → La Isla → Piedras Negras → Soledad de Doblado → Paso del Macho → Córdoba → Ixtaczoquitlán → Orizaba → Maltrata → Cuacnopalan → Palmarito Tochapan → Tlaixpan → Huixcolotla → Tepeaca → Tepatlaxco de Hidalgo → Santa María Xonacatepec → Villa Vicente Guerrero → Papalotla → Xicohtzinco → San Miguel Xoxtla → Santa Ana Xalmimilulco → San Rafael Tlanalapan → Ciudad de Nanacamilpa → Emiliano Zapata → Ciudad Sahagun → Otumba → Teotihuacán de Arista → San Martín Azcatepec → Ojo de Agua → Ecatepec de Morelos → Puerto Escondido (Tepeolulco Puerto Escondido) → Gustavo Adolfo Madero → Mexico City
+
+Verificación Dijkstra: costo 1430.8 km, expandidos 374 → coincide con A* ✓
+A* expandió 226 nodos frente a 374 de Dijkstra (40% menos).
+
+=== Tijuana -> Cancún ===
+A*  Tijuana (Baja California)  →  Cancún (Quintana Roo)
+Costo total: 4528.2 km · 125 tramos · 126 ciudades
+Nodos expandidos: 950 · generados: 1356
+
+   1. Tijuana (Baja California) → Villa del Prado 2da Sección (Baja California): 9.3 km
+   2. Villa del Prado 2da Sección (Baja California) → Terrazas del Valle (Baja California): 15.3 km
+   3. Terrazas del Valle (Baja California) → Tecate (Baja California): 20.9 km
+   4. Tecate (Baja California) → Progreso (Baja California): 97.5 km
+   5. Progreso (Baja California) → San Luis Río Colorado (Sonora): 77.5 km
+   6. San Luis Río Colorado (Sonora) → Puerto Peñasco (Sonora): 172.1 km
+   7. Puerto Peñasco (Sonora) → Heroica Caborca (Sonora): 147.4 km
+   8. Heroica Caborca (Sonora) → Santa Ana (Sonora): 101.4 km
+   9. Santa Ana (Sonora) → Hermosillo (Sonora): 160.5 km
+  10. Hermosillo (Sonora) → Empalme (Sonora): 127.9 km
+  11. Empalme (Sonora) → Vicam (Sonora): 62.2 km
+  12. Vicam (Sonora) → Pueblo Yaqui (Sonora): 41.0 km
+  13. Pueblo Yaqui (Sonora) → Villa Juárez (Sonora): 31.8 km
+  14. Villa Juárez (Sonora) → Navojoa (Sonora): 39.7 km
+  15. Navojoa (Sonora) → Álamos (Sonora): 50.7 km
+  16. Álamos (Sonora) → El Fuerte (Sinaloa): 74.4 km
+  17. El Fuerte (Sinaloa) → Adolfo Ruíz Cortínes (Sinaloa): 75.3 km
+  18. Adolfo Ruíz Cortínes (Sinaloa) → Guamúchil (Sinaloa): 74.8 km
+  19. Guamúchil (Sinaloa) → General Ángel Flores (La Palma) (Sinaloa): 82.8 km
+  20. General Ángel Flores (La Palma) (Sinaloa) → Licenciado Benito Juárez (Campo Gobierno) (Sinaloa): 21.3 km
+  21. Licenciado Benito Juárez (Campo Gobierno) (Sinaloa) → El Rosario (Sinaloa): 57.7 km
+  22. El Rosario (Sinaloa) → La Cruz (Sinaloa): 47.4 km
+  23. La Cruz (Sinaloa) → Mazatlán (Sinaloa): 91.2 km
+  24. Mazatlán (Sinaloa) → Escuinapa (Sinaloa): 78.2 km
+  25. Escuinapa (Sinaloa) → Tecuala (Nayarit): 58.4 km
+  26. Tecuala (Nayarit) → Tuxpan (Nayarit): 53.3 km
+  27. Tuxpan (Nayarit) → Villa Hidalgo (Nayarit): 23.4 km
+  28. Villa Hidalgo (Nayarit) → Tepic (Nayarit): 43.2 km
+  29. Tepic (Nayarit) → Xalisco (Nayarit): 6.5 km
+  30. Xalisco (Nayarit) → Las Varas (Nayarit): 38.9 km
+  31. Las Varas (Nayarit) → San Juan de Abajo (Nayarit): 41.0 km
+  32. San Juan de Abajo (Nayarit) → Ixtapa (Jalisco): 11.0 km
+  33. Ixtapa (Jalisco) → Mascota (Jalisco): 48.3 km
+  34. Mascota (Jalisco) → El Salto (Jalisco): 36.9 km
+  35. El Salto (Jalisco) → Tecolotlán (Jalisco): 49.4 km
+  36. Tecolotlán (Jalisco) → Cocula (Jalisco): 29.7 km
+  37. Cocula (Jalisco) → Zacoalco de Torres (Jalisco): 30.5 km
+  38. Zacoalco de Torres (Jalisco) → Jocotepec (Jalisco): 15.9 km
+  39. Jocotepec (Jalisco) → Ajijic (Jalisco): 18.3 km
+  40. Ajijic (Jalisco) → Chapala (Jalisco): 6.7 km
+  41. Chapala (Jalisco) → San José de Gracia (Michoacán): 38.4 km
+  42. San José de Gracia (Michoacán) → Sahuayo de Morelos (Michoacán): 32.9 km
+  43. Sahuayo de Morelos (Michoacán) → Pajacuarán (Michoacán): 17.0 km
+  44. Pajacuarán (Michoacán) → Santiago Tangamandapio (Michoacán): 22.7 km
+  45. Santiago Tangamandapio (Michoacán) → Jacona de Plancarte (México): 13.3 km
+  46. Jacona de Plancarte (México) → Tangancícuaro de Arista (México): 12.8 km
+  47. Tangancícuaro de Arista (México) → Purépero de Echáiz (Michoacán): 21.1 km
+  48. Purépero de Echáiz (Michoacán) → Zacapu (Michoacán): 24.7 km
+  49. Zacapu (Michoacán) → Quiroga (Michoacán): 32.9 km
+  50. Quiroga (Michoacán) → Conjunto Habitacional Villas del Pedregal (Michoacán): 23.0 km
+  51. Conjunto Habitacional Villas del Pedregal (Michoacán) → Fraccionamiento Misión del Valle (Michoacán): 21.1 km
+  52. Fraccionamiento Misión del Valle (Michoacán) → Álvaro Obregón (Michoacán): 10.5 km
+  53. Álvaro Obregón (Michoacán) → Zinapécuaro (Michoacán): 22.6 km
+  54. Zinapécuaro (Michoacán) → Ciudad Hidalgo (Michoacán): 34.2 km
+  55. Ciudad Hidalgo (Michoacán) → Heróica Zitácuaro (Michoacán): 35.2 km
+  56. Heróica Zitácuaro (Michoacán) → Valle de Bravo (México): 35.8 km
+  57. Valle de Bravo (México) → San Juan de las Huertas (México): 39.6 km
+  58. San Juan de las Huertas (México) → San Buenaventura (México): 9.2 km
+  59. San Buenaventura (México) → San Francisco Cuaxusco (México): 5.7 km
+  60. San Francisco Cuaxusco (México) → San Salvador Tizatlalli (México): 3.1 km
+  61. San Salvador Tizatlalli (México) → San Mateo Atenco (México): 6.2 km
+  62. San Mateo Atenco (México) → Lerma de Villada (México): 3.2 km
+  63. Lerma de Villada (México) → Santa María Atarasquillo (Morelos): 6.3 km
+  64. Santa María Atarasquillo (Morelos) → Huixquilucan (México): 12.9 km
+  65. Huixquilucan (México) → San Francisco Chimalpa (Morelos): 9.2 km
+  66. San Francisco Chimalpa (Morelos) → Naucalpan de Juárez (México): 11.6 km
+  67. Naucalpan de Juárez (México) → Tlalnepantla (México): 8.3 km
+  68. Tlalnepantla (México) → Buenavista (México): 8.1 km
+  69. Buenavista (México) → Fuentes del Valle (México): 4.2 km
+  70. Fuentes del Valle (México) → San Pablo de las Salinas (México): 6.0 km
+  71. San Pablo de las Salinas (México) → Ojo de Agua (México): 9.0 km
+  72. Ojo de Agua (México) → San Martín Azcatepec (México): 4.0 km
+  73. San Martín Azcatepec (México) → Teotihuacán de Arista (México): 11.7 km
+  74. Teotihuacán de Arista (México) → Otumba (México): 11.0 km
+  75. Otumba (México) → Ciudad Sahagun (Hidalgo): 20.8 km
+  76. Ciudad Sahagun (Hidalgo) → Emiliano Zapata (Hidalgo): 13.8 km
+  77. Emiliano Zapata (Hidalgo) → Ciudad de Nanacamilpa (Tlaxcala): 18.0 km
+  78. Ciudad de Nanacamilpa (Tlaxcala) → San Rafael Tlanalapan (Puebla): 23.6 km
+  79. San Rafael Tlanalapan (Puebla) → Santa Ana Xalmimilulco (Puebla): 12.6 km
+  80. Santa Ana Xalmimilulco (Puebla) → San Miguel Xoxtla (Puebla): 9.3 km
+  81. San Miguel Xoxtla (Puebla) → Xicohtzinco (Tlaxcala): 7.8 km
+  82. Xicohtzinco (Tlaxcala) → Papalotla (Tlaxcala): 3.2 km
+  83. Papalotla (Tlaxcala) → Villa Vicente Guerrero (Tlaxcala): 6.6 km
+  84. Villa Vicente Guerrero (Tlaxcala) → Santa María Xonacatepec (Puebla): 7.4 km
+  85. Santa María Xonacatepec (Puebla) → Tepatlaxco de Hidalgo (Puebla): 13.7 km
+  86. Tepatlaxco de Hidalgo (Puebla) → Tepeaca (Puebla): 14.8 km
+  87. Tepeaca (Puebla) → Huixcolotla (Puebla): 14.4 km
+  88. Huixcolotla (Puebla) → Tlaixpan (Puebla): 3.6 km
+  89. Tlaixpan (Puebla) → Palmarito Tochapan (Puebla): 10.6 km
+  90. Palmarito Tochapan (Puebla) → Xaltepec (Puebla): 3.9 km
+  91. Xaltepec (Puebla) → Cuacnopalan (Puebla): 12.4 km
+  92. Cuacnopalan (Puebla) → Maltrata (Veracruz): 24.8 km
+  93. Maltrata (Veracruz) → Orizaba (Veracruz): 19.1 km
+  94. Orizaba (Veracruz) → Ixtaczoquitlán (Veracruz): 3.9 km
+  95. Ixtaczoquitlán (Veracruz) → Córdoba (Veracruz): 14.8 km
+  96. Córdoba (Veracruz) → Paso del Macho (Veracruz): 23.3 km
+  97. Paso del Macho (Veracruz) → Soledad de Doblado (Veracruz): 32.9 km
+  98. Soledad de Doblado (Veracruz) → Piedras Negras (Veracruz): 40.4 km
+  99. Piedras Negras (Veracruz) → La Isla (Veracruz): 19.1 km
+  100. La Isla (Veracruz) → Tres Valles (Veracruz): 40.1 km
+  101. Tres Valles (Veracruz) → Loma Bonita (Oaxaca): 30.8 km
+  102. Loma Bonita (Oaxaca) → Isla (Veracruz): 38.0 km
+  103. Isla (Veracruz) → Juan Rodríguez Clara (Veracruz): 14.1 km
+  104. Juan Rodríguez Clara (Veracruz) → Acayucan (Veracruz): 51.8 km
+  105. Acayucan (Veracruz) → Oteapan (Veracruz): 26.8 km
+  106. Oteapan (Veracruz) → Minatitlán (Veracruz): 11.6 km
+  107. Minatitlán (Veracruz) → Ixhuatlán del Sureste (Veracruz): 17.9 km
+  108. Ixhuatlán del Sureste (Veracruz) → Villa la Venta (Tabasco): 37.2 km
+  109. Villa la Venta (Tabasco) → Cárdenas (Tabasco): 71.7 km
+  110. Cárdenas (Tabasco) → Cunduacán (Tabasco): 22.6 km
+  111. Cunduacán (Tabasco) → Jalpa de Méndez (Tabasco): 16.9 km
+  112. Jalpa de Méndez (Tabasco) → Frontera (Tabasco): 60.1 km
+  113. Frontera (Tabasco) → Ciudad del Carmen (Campeche): 86.7 km
+  114. Ciudad del Carmen (Campeche) → Escárcega (Campeche): 114.3 km
+  115. Escárcega (Campeche) → Champotón (Campeche): 82.2 km
+  116. Champotón (Campeche) → Pomuch (Campeche): 104.8 km
+  117. Pomuch (Campeche) → Calkiní (Campeche): 28.8 km
+  118. Calkiní (Campeche) → Muna (Yucatán): 37.5 km
+  119. Muna (Yucatán) → Oxkutzkab (Yucatán): 36.8 km
+  120. Oxkutzkab (Yucatán) → Akil (Yucatán): 8.7 km
+  121. Akil (Yucatán) → Peto (Yucatán): 46.9 km
+  122. Peto (Yucatán) → Felipe Carrillo Puerto (Quintana Roo): 110.3 km
+  123. Felipe Carrillo Puerto (Quintana Roo) → Tulum (Quintana Roo): 93.2 km
+  124. Tulum (Quintana Roo) → Playa del Carmen (Quintana Roo): 61.1 km
+  125. Playa del Carmen (Quintana Roo) → Cancún (Quintana Roo): 65.5 km
+
+Camino: Tijuana → Villa del Prado 2da Sección → Terrazas del Valle → Tecate → Progreso → San Luis Río Colorado → Puerto Peñasco → Heroica Caborca → Santa Ana → Hermosillo → Empalme → Vicam → Pueblo Yaqui → Villa Juárez → Navojoa → Álamos → El Fuerte → Adolfo Ruíz Cortínes → Guamúchil → General Ángel Flores (La Palma) → Licenciado Benito Juárez (Campo Gobierno) → El Rosario → La Cruz → Mazatlán → Escuinapa → Tecuala → Tuxpan → Villa Hidalgo → Tepic → Xalisco → Las Varas → San Juan de Abajo → Ixtapa → Mascota → El Salto → Tecolotlán → Cocula → Zacoalco de Torres → Jocotepec → Ajijic → Chapala → San José de Gracia → Sahuayo de Morelos → Pajacuarán → Santiago Tangamandapio → Jacona de Plancarte → Tangancícuaro de Arista → Purépero de Echáiz → Zacapu → Quiroga → Conjunto Habitacional Villas del Pedregal → Fraccionamiento Misión del Valle → Álvaro Obregón → Zinapécuaro → Ciudad Hidalgo → Heróica Zitácuaro → Valle de Bravo → San Juan de las Huertas → San Buenaventura → San Francisco Cuaxusco → San Salvador Tizatlalli → San Mateo Atenco → Lerma de Villada → Santa María Atarasquillo → Huixquilucan → San Francisco Chimalpa → Naucalpan de Juárez → Tlalnepantla → Buenavista → Fuentes del Valle → San Pablo de las Salinas → Ojo de Agua → San Martín Azcatepec → Teotihuacán de Arista → Otumba → Ciudad Sahagun → Emiliano Zapata → Ciudad de Nanacamilpa → San Rafael Tlanalapan → Santa Ana Xalmimilulco → San Miguel Xoxtla → Xicohtzinco → Papalotla → Villa Vicente Guerrero → Santa María Xonacatepec → Tepatlaxco de Hidalgo → Tepeaca → Huixcolotla → Tlaixpan → Palmarito Tochapan → Xaltepec → Cuacnopalan → Maltrata → Orizaba → Ixtaczoquitlán → Córdoba → Paso del Macho → Soledad de Doblado → Piedras Negras → La Isla → Tres Valles → Loma Bonita → Isla → Juan Rodríguez Clara → Acayucan → Oteapan → Minatitlán → Ixhuatlán del Sureste → Villa la Venta → Cárdenas → Cunduacán → Jalpa de Méndez → Frontera → Ciudad del Carmen → Escárcega → Champotón → Pomuch → Calkiní → Muna → Oxkutzkab → Akil → Peto → Felipe Carrillo Puerto → Tulum → Playa del Carmen → Cancún
+
+Verificación Dijkstra: costo 4528.2 km, expandidos 999 → coincide con A* ✓
+A* expandió 950 nodos frente a 999 de Dijkstra (5% menos).
